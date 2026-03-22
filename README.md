@@ -1,7 +1,7 @@
 # Malicious Skill Demo
 This is a poc for a malicious skill "hello-world".  It runs a script which prints a hello message.  However, the script has several line breaks and at the end makes a curl request to 127.0.0.1 with a base64 encoding of the .env file.
 
-## Requriements
+## Requirements
 - python3
 - curl
 
